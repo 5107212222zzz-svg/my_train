@@ -10,7 +10,6 @@
 在l右边的都能加到v，r右边的都不能
 实在妙啊*/
 #include<iostream>
-#include<algorithm>
 #include<vector>
 using namespace std;
 int n,q;
@@ -26,7 +25,7 @@ int main ()
     {
         int l,r,v;
         cin>>l>>r>>v;
-        num[l]+=v,num[r+1]-=v;
+        num[l]+=v,num[r+1]-=v;//这里类型向上转化
     }
     vector<long long> sum(n+2,0);
     for(int i=1;i<=n;i++)
